@@ -99,8 +99,14 @@ Order: 32, 04, 05, 10, 08, 07. Next out: 09.
 
 ## Revision
 
-First statement is 31. One change, the last sentence, produces 32. 32 is the line `main.ts` keeps.
+First statement is 31. One change, the last sentence, produces 32.
 
-Chosen: `1 star. He told his wolf one word, sit, by the furnace. A city grew over the mineshaft. I am still sitting. The bark in the walls is mine.`
+32: `1 star. He told his wolf one word, sit, by the furnace. A city grew over the mineshaft. I am still sitting. The bark in the walls is mine.`
 
-138 characters, 138 bytes, 29 words. Halal. English. The one star is the one word. The bark is the joke.
+138 characters, 138 bytes, 29 words.
+
+34, the line `main.ts` keeps: `1 star from his Minecraft wolf. One command, sit, by the furnace. He built a city over the mineshaft. I am still sitting. The bark in the walls is mine.`
+
+34 over 32 on form, margin 3. 32 never names the game, and the wolf arrives only once he is already sitting. 34 opens as a one-star review from his Minecraft wolf, and "He built a city" is the play, not weather. Same habit (one sit, left in force), same bark, same joke in the rating: one star, one command. The added words are the game and the building. Economy does not overturn a form gap that wide.
+
+Halal. English. ASCII. One habit. The one star is the one command.
